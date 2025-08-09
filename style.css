@@ -1,0 +1,98 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* colors */
+
+:root {
+  --clr-white: hsl(0, 0%, 100%);
+  --clr-slate-300: hsl(212, 45%, 89%);
+  --clr-slate-500: hsl(216, 15%, 48%);
+  --clr-slate-900: hsl(218, 44%, 22%);
+}
+
+/* fonts */
+/* outfit-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400;
+  src: url("./outfit-v14-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* outfit-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 700;
+  src: url("./outfit-v14-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Outfit", sans-serif;
+}
+
+.main-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  background-color: var(--clr-slate-300);
+}
+
+.wrapper {
+  width: 90%;
+  max-width: 34rem;
+  background-color: var(--clr-white);
+  padding: 2.2rem;
+  border-radius: 2.2rem;
+}
+
+.qr-code-img{
+  text-align: center;
+}
+
+.qr-img {
+  width: 32rem;
+  border-radius: 1.8rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.main-heading{
+  margin: 1.8rem 0;
+  text-align: center;
+}
+
+.heading{
+  color: var(--clr-slate-900);
+  font-size: 2.4rem;
+}
+
+.main-description{
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+.description{
+  color: var(--clr-slate-500);
+  font-size: 1.6rem;
+}
+
+/* Footer */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 2rem;
+  font-weight: 600;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
